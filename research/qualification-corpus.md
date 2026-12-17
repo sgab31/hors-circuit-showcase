@@ -42,3 +42,23 @@ La collecte et l'exploitation ont des responsabilités distinctes. L'import ne d
 Mutualiser collecte, recherche, classification, qualification, déduplication et rapprochements lorsque les contrats et tests le permettent. Les services communs restent facultatifs. Les échanges entre réseaux indépendants et la publication volontaire constituent des perspectives, non des fonctionnalités livrées.
 
 Source : note interne de clôture V06 du 04/12/2026 ; version publique sans corpus brut, noms individuels, chemins d'exploitation ni données de production.
+
+## Architecture fonctionnelle et parcours
+
+Le prototype sépare le corpus importé, le service d'exploitation et l'interface. Le service Python lit un instantané JSON ; l'interface permet la recherche, les filtres et l'exploration. Les rapprochements sont des propositions à examiner, non des décisions automatiques.
+
+```mermaid
+flowchart LR
+  S[Sources] -. collecte cible .-> C[Corpus qualifié]
+  C --> I[Instantané importé]
+  I --> E[Service exploitation]
+  E --> U[Recherche et exploration]
+  U --> H[Examen humain]
+  E -. option expérimentale .-> M[Modèle local]
+```
+
+Exemple fictif : une association recherche un lieu et une compétence de réparation. Le système peut faire émerger des pistes complémentaires, puis présenter les éléments de provenance. La disponibilité effective et le consentement doivent être confirmés hors du rapprochement.
+
+Le dossier de recette rapporte des vérifications métier, API et navigateur sur un environnement de laboratoire. Les parcours sur corpus réel, la qualité des rapprochements et la collaboration persistante restent à évaluer. L'IA locale est facultative ; aucun appel à un modèle réel n'est attesté dans la note de clôture.
+
+**Sources complémentaires :** état technique V06, 4 décembre 2026 ; [architecture publique](../ARCHITECTURE.md) ; [contrat d'échange proposé](https://github.com/sgab31/open-interoperability/blob/main/research/contrat-echange-sga.md).
