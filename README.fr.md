@@ -21,3 +21,8 @@ Le dossier de livraison interne rapporte 37 assertions JavaScript, 11 tests Pyth
 Formats d'échange ouverts, provenance, consentement, composants remplaçables et rapprochements sous contrôle humain. Coopérer sans imposer une plateforme commune.
 
 Vitrine documentaire uniquement ; ni code privé ni version exécutable. [État](STATUS.md) · [Feuille de route](ROADMAP.md).
+
+## Recherche et conception
+
+- [Qualifier avant de rapprocher](research/qualification-corpus.md)
+- [Interopérabilité : un contrat commun, pas un système unique](https://github.com/sgab31/open-interoperability/blob/main/research/contrat-echange-sga.md)
