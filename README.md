@@ -1,5 +1,7 @@
 # Hors-Circuit
 
+[Français](README.fr.md) · [Architecture](ARCHITECTURE.md) · [Portfolio](https://github.com/sgab31)
+
 **Connecting communities without centralizing them**
 
 Independent citizen initiatives often have difficulty discovering each other without relying on centralized platforms. Hors-Circuit explores a different approach: discovery, qualification and cooperation across autonomous communities.
