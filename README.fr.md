@@ -26,3 +26,7 @@ Vitrine documentaire uniquement ; ni code privé ni version exécutable. [État]
 
 - [Qualifier avant de rapprocher](research/qualification-corpus.md)
 - [Interopérabilité : un contrat commun, pas un système unique](https://github.com/sgab31/open-interoperability/blob/main/research/contrat-echange-sga.md)
+
+## Soutenir et contribuer
+
+Vos retours, idées et contributions au code sont bienvenus. Pour découvrir les autres façons de soutenir mon travail indépendant, consultez [la page de contribution](https://stephan-gabrielli.fr/contribuer/).
