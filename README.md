@@ -25,3 +25,7 @@ This is a public documentation showcase. It does not contain the private impleme
 ## Research and design notes / Recherche et conception
 
 - [Qualifier avant de rapprocher](research/qualification-corpus.md) (FR)
+
+## Support and contribute
+
+You can contribute feedback, ideas or code. To explore other ways to support my independent work, visit [the contribution page](https://stephan-gabrielli.fr/contribuer/).
